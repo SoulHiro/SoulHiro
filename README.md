@@ -17,7 +17,7 @@
       <h4>🌍 Languages</h4>
       <p>Portuguese (native) and English.</p>
       <h4>🎯 Right now</h4>
-      <p>Studying AI Engineering every day, documenting the journey on YouTube and open to junior AI / software engineering roles.</p>
+      <p>Working as a full-stack developer, studying to become an <b>AI Engineer</b>, documenting the journey on YouTube and open to full-stack and AI engineering roles.</p>
       <br/>
       <a href="https://victormts.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
       <a href="https://www.linkedin.com/in/victormts" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
