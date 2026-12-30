@@ -15,7 +15,7 @@
       <p>I'm Victor, 20, a software engineer from Brazil working my way into <b>AI Engineering</b>. I build full-stack products with TypeScript, React and Next.js, and I'm now going deep on Python, LLMs, RAG, agents and evals.</p>
       <p>I like shipping real tools for real people: a Markdown editor with a voice assistant, a video studio app for my YouTube channel, a learning platform in Portuguese and the bot that runs the Center Café community.</p>
       <h4>🌍 Languages</h4>
-      <p>Portuguese (native) and English.</p>
+      <p>Portuguese (native) and English (basic, studying daily).</p>
       <h4>🎯 Right now</h4>
       <p>Working as a full-stack developer, studying to become an <b>AI Engineer</b>, documenting the journey on YouTube and open to full-stack and AI engineering roles.</p>
       <br/>
